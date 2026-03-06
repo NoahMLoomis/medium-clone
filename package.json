@@ -29,7 +29,7 @@
   "devDependencies": {
     "autoprefixer": "^10.4.13",
     "postcss": "^8.4.18",
-    "supabase": "^1.11.7",
+    "supabase": "^2.76.17",
     "tailwind": "^4.0.0",
     "tailwindcss": "^3.2.2"
   }
